@@ -14,6 +14,8 @@ services:
       - seccomp:unconfined
     volumes: 
       - ctf-data:/home/ctf
+      - root-data:/root
 
 volumes:
   ctf-data:
+  root-data:
