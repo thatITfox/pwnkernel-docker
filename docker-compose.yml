@@ -8,6 +8,10 @@ services:
     stdin_open: true
     tty: true 
     command: /bin/bash 
+    cap_add:
+      - SYS_PTRACE
+    security_opt:
+      - seccomp:unconfined
     volumes: 
       - ctf-data:/home/ctf
 
